@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Silver-haired celestial mage figure studio shot">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="36%" r="78%">
+      <stop offset="0%" stop-color="#1b1a20"/>
+      <stop offset="55%" stop-color="#101015"/>
+      <stop offset="100%" stop-color="#070708"/>
+    </radialGradient>
+    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#aee4ff"/>
+      <stop offset="100%" stop-color="#3a86d6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="robe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34323c"/>
+      <stop offset="100%" stop-color="#16151a"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f6fa"/>
+      <stop offset="100%" stop-color="#b9bfc9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+
+  <!-- stars -->
+  <g fill="#dfe8f5">
+    <circle cx="180" cy="180" r="2.5"/><circle cx="250" cy="120" r="1.8"/>
+    <circle cx="600" cy="160" r="2.2"/><circle cx="660" cy="240" r="1.6"/>
+    <circle cx="140" cy="320" r="1.6"/><circle cx="680" cy="380" r="2"/>
+    <circle cx="120" cy="500" r="1.8"/><circle cx="700" cy="520" r="1.6"/>
+  </g>
+
+  <ellipse cx="400" cy="892" rx="240" ry="44" fill="#000000" opacity="0.55"/>
+  <ellipse cx="400" cy="884" rx="210" ry="34" fill="#1e1d24"/>
+  <ellipse cx="400" cy="880" rx="210" ry="30" fill="#26252d"/>
+
+  <!-- staff + orb -->
+  <rect x="556" y="300" width="12" height="560" rx="6" fill="#5a4a38"/>
+  <circle cx="562" cy="270" r="80" fill="url(#orb)"/>
+  <circle cx="562" cy="270" r="26" fill="#eaf7ff"/>
+
+  <g>
+    <!-- robe -->
+    <path d="M400 350
+             C 472 350 506 430 512 540
+             L 540 858 L 260 858 L 288 540
+             C 294 430 328 350 400 350 Z" fill="url(#robe)"/>
+    <!-- celestial trim -->
+    <path d="M300 560 L 500 560 L 506 600 L 294 600 Z" fill="#3a86d6" opacity="0.8"/>
+    <path d="M330 650 L 470 650 L 472 678 L 328 678 Z" fill="#5ec2ff" opacity="0.5"/>
+    <!-- star emblem -->
+    <path d="M400 470 l 10 26 28 2 -22 18 8 27 -24 -16 -24 16 8 -27 -22 -18 28 -2 z" fill="#aee4ff"/>
+
+    <!-- head -->
+    <circle cx="400" cy="296" r="56" fill="#ecdfd6"/>
+    <!-- silver hair -->
+    <path d="M344 296 C 332 214 382 188 400 188 C 418 188 468 214 456 296
+             C 470 360 460 470 472 600 L 446 600 C 452 470 446 360 438 300
+             L 362 300 C 354 360 348 470 354 600 L 328 600 C 340 470 330 360 344 296 Z" fill="url(#silver)"/>
+    <!-- arm to staff -->
+    <path d="M452 470 C 510 460 540 470 556 500 L 546 528 C 520 506 486 500 446 510 Z" fill="#2a2932"/>
+  </g>
+
+  <ellipse cx="400" cy="912" rx="150" ry="14" fill="#5ec2ff" opacity="0.10"/>
+  <rect width="800" height="1000" fill="#000000" opacity="0.05"/>
+</svg>

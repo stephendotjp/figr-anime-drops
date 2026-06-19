@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Crimson sword maiden figure studio shot">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#1d1a1a"/>
+      <stop offset="55%" stop-color="#121011"/>
+      <stop offset="100%" stop-color="#070606"/>
+    </radialGradient>
+    <radialGradient id="spot" cx="50%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#e0392b" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e0392b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff5a47"/>
+      <stop offset="100%" stop-color="#9e1d16"/>
+    </linearGradient>
+    <linearGradient id="cloak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a3436"/>
+      <stop offset="100%" stop-color="#161314"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3f3f5"/>
+      <stop offset="100%" stop-color="#8a8a90"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#spot)"/>
+
+  <!-- pedestal -->
+  <ellipse cx="400" cy="892" rx="240" ry="44" fill="#000000" opacity="0.55"/>
+  <ellipse cx="400" cy="884" rx="210" ry="34" fill="#201c1d"/>
+  <ellipse cx="400" cy="880" rx="210" ry="30" fill="#2a2526"/>
+
+  <!-- blade raised -->
+  <g transform="rotate(18 470 420)">
+    <rect x="462" y="120" width="16" height="430" rx="6" fill="url(#blade)"/>
+    <rect x="455" y="548" width="30" height="22" rx="4" fill="#caa24a"/>
+    <rect x="466" y="566" width="8" height="70" rx="3" fill="#3a2f22"/>
+  </g>
+
+  <!-- figure -->
+  <g>
+    <!-- cloak / body -->
+    <path d="M400 360
+             C 470 360 500 430 506 520
+             L 524 850 L 276 850 L 294 520
+             C 300 430 330 360 400 360 Z" fill="url(#cloak)"/>
+    <!-- sash accent -->
+    <path d="M300 520 L 506 540 L 500 580 L 296 558 Z" fill="#e0392b"/>
+    <!-- torso highlight -->
+    <path d="M360 400 C 400 380 440 400 446 470 L 432 640 L 368 640 Z" fill="#262122"/>
+    <!-- head -->
+    <circle cx="400" cy="300" r="58" fill="#e9d9cf"/>
+    <!-- crimson hair -->
+    <path d="M342 296 C 330 220 380 196 400 196 C 420 196 470 220 458 296
+             C 470 330 462 392 470 470 L 446 470 C 452 380 446 330 438 300
+             C 430 360 432 430 426 470 L 374 470 C 368 430 370 360 362 300
+             C 354 330 348 380 354 470 L 330 470 C 338 392 330 330 342 296 Z" fill="url(#hair)"/>
+    <!-- arm to blade -->
+    <path d="M452 470 C 500 460 512 500 506 540 L 470 548 C 466 510 458 490 440 500 Z" fill="#2c2728"/>
+  </g>
+
+  <!-- floor reflection -->
+  <ellipse cx="400" cy="912" rx="150" ry="14" fill="#e0392b" opacity="0.10"/>
+  <rect width="800" height="1000" fill="#000000" opacity="0.06"/>
+</svg>

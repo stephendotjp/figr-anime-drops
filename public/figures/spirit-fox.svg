@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Nine-tailed spirit fox figure studio shot">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="74%">
+      <stop offset="0%" stop-color="#1d1818"/>
+      <stop offset="55%" stop-color="#110d0d"/>
+      <stop offset="100%" stop-color="#060505"/>
+    </radialGradient>
+    <radialGradient id="spirit" cx="50%" cy="42%" r="52%">
+      <stop offset="0%" stop-color="#ff7a4d" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#ff7a4d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6f6f8"/>
+      <stop offset="100%" stop-color="#c2c2cc"/>
+    </linearGradient>
+    <linearGradient id="tail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbfbfd"/>
+      <stop offset="100%" stop-color="#e0392b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#spirit)"/>
+
+  <ellipse cx="400" cy="892" rx="240" ry="44" fill="#000000" opacity="0.55"/>
+  <ellipse cx="400" cy="884" rx="210" ry="34" fill="#1c1717"/>
+  <ellipse cx="400" cy="880" rx="210" ry="30" fill="#241d1d"/>
+
+  <!-- nine tails fanned behind -->
+  <g>
+    <g fill="url(#tail)" opacity="0.95">
+      <path d="M400 560 C 230 470 150 330 176 250 C 250 300 330 420 400 560 Z"/>
+      <path d="M400 560 C 250 430 210 280 250 200 C 320 270 370 410 400 560 Z"/>
+      <path d="M400 560 C 300 410 300 250 350 180 C 390 260 408 400 400 560 Z"/>
+      <path d="M400 560 C 360 400 388 250 400 176 C 412 250 440 400 400 560 Z"/>
+      <path d="M400 560 C 500 410 500 250 450 180 C 410 260 392 400 400 560 Z"/>
+      <path d="M400 560 C 550 430 590 280 550 200 C 480 270 430 410 400 560 Z"/>
+      <path d="M400 560 C 570 470 650 330 624 250 C 550 300 470 420 400 560 Z"/>
+      <path d="M400 560 C 300 500 200 470 150 420 C 240 410 330 470 400 560 Z"/>
+      <path d="M400 560 C 500 500 600 470 650 420 C 560 410 470 470 400 560 Z"/>
+    </g>
+  </g>
+
+  <g>
+    <!-- body -->
+    <path d="M400 470
+             C 466 470 494 540 500 620
+             L 522 858 L 278 858 L 300 620
+             C 306 540 334 470 400 470 Z" fill="url(#fur)"/>
+    <!-- belly shadow -->
+    <path d="M370 540 L 430 540 L 440 760 L 360 760 Z" fill="#d0d0da"/>
+    <!-- head -->
+    <circle cx="400" cy="430" r="58" fill="url(#fur)"/>
+    <!-- ears -->
+    <path d="M344 410 L 332 330 L 384 392 Z" fill="url(#fur)"/>
+    <path d="M456 410 L 468 330 L 416 392 Z" fill="url(#fur)"/>
+    <path d="M348 396 L 344 354 L 372 390 Z" fill="#e0392b"/>
+    <path d="M452 396 L 456 354 L 428 390 Z" fill="#e0392b"/>
+    <!-- face marks -->
+    <path d="M362 430 q -16 14 -10 36 q 16 -8 24 -22 z" fill="#e0392b" opacity="0.7"/>
+    <path d="M438 430 q 16 14 10 36 q -16 -8 -24 -22 z" fill="#e0392b" opacity="0.7"/>
+    <circle cx="380" cy="424" r="6" fill="#1a1a1f"/>
+    <circle cx="420" cy="424" r="6" fill="#1a1a1f"/>
+    <path d="M392 448 L 408 448 L 400 458 Z" fill="#1a1a1f"/>
+  </g>
+
+  <ellipse cx="400" cy="912" rx="150" ry="14" fill="#e0392b" opacity="0.10"/>
+  <rect width="800" height="1000" fill="#000000" opacity="0.06"/>
+</svg>

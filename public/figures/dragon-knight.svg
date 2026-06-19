@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Dragon knight figure studio shot">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="76%">
+      <stop offset="0%" stop-color="#1e1a18"/>
+      <stop offset="55%" stop-color="#120f0d"/>
+      <stop offset="100%" stop-color="#070605"/>
+    </radialGradient>
+    <radialGradient id="ember" cx="50%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#ff7a2e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ff7a2e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a3236"/>
+      <stop offset="100%" stop-color="#15110f"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8e8ee"/>
+      <stop offset="100%" stop-color="#9a9aa4"/>
+    </linearGradient>
+    <linearGradient id="wing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7a1a12"/>
+      <stop offset="100%" stop-color="#3a0d09"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#ember)"/>
+
+  <ellipse cx="400" cy="892" rx="240" ry="44" fill="#000000" opacity="0.58"/>
+  <ellipse cx="400" cy="884" rx="210" ry="34" fill="#1b1614"/>
+  <ellipse cx="400" cy="880" rx="210" ry="30" fill="#241d1a"/>
+
+  <!-- dragon wing -->
+  <g fill="url(#wing)">
+    <path d="M470 360 C 600 330 700 380 720 470 C 660 450 600 470 560 520
+             C 580 460 540 410 470 420 Z"/>
+    <path d="M560 520 C 640 500 690 520 712 560 C 660 552 620 566 596 600
+             C 600 560 584 534 556 540 Z"/>
+  </g>
+
+  <!-- great sword planted -->
+  <g>
+    <rect x="232" y="300" width="20" height="470" rx="6" fill="url(#steel)"/>
+    <rect x="206" y="296" width="72" height="20" rx="6" fill="#caa24a"/>
+    <rect x="236" y="770" width="12" height="70" rx="4" fill="#3a2f22"/>
+    <circle cx="242" cy="292" r="12" fill="#e0392b"/>
+  </g>
+
+  <g>
+    <!-- legs -->
+    <path d="M352 620 L 392 620 L 388 850 L 336 850 Z" fill="url(#plate)"/>
+    <path d="M408 620 L 448 620 L 464 850 L 412 850 Z" fill="url(#plate)"/>
+    <!-- torso plate -->
+    <path d="M334 430 L 466 430 L 484 620 L 316 620 Z" fill="url(#plate)"/>
+    <path d="M362 450 L 438 450 L 450 590 L 350 590 Z" fill="url(#steel)"/>
+    <!-- dragon crest gem -->
+    <path d="M400 500 l 12 20 -12 22 -12 -22 z" fill="#e0392b"/>
+    <!-- shoulders -->
+    <path d="M300 430 L 360 430 L 352 492 L 290 484 Z" fill="url(#steel)"/>
+    <path d="M440 430 L 500 430 L 510 484 L 448 492 Z" fill="url(#steel)"/>
+    <!-- arms -->
+    <rect x="294" y="484" width="42" height="150" rx="10" fill="url(#plate)"/>
+    <rect x="464" y="484" width="42" height="150" rx="10" fill="url(#plate)"/>
+
+    <!-- helmet -->
+    <path d="M360 350 L 440 350 L 446 430 L 354 430 Z" fill="url(#steel)"/>
+    <path d="M376 376 L 424 376 L 420 410 L 380 410 Z" fill="#0c0b0a"/>
+    <rect x="384" y="386" width="32" height="7" rx="3" fill="#ff7a2e"/>
+    <!-- horns -->
+    <path d="M356 350 L 330 300 L 360 340 Z" fill="url(#steel)"/>
+    <path d="M444 350 L 470 300 L 440 340 Z" fill="url(#steel)"/>
+  </g>
+
+  <ellipse cx="400" cy="912" rx="150" ry="14" fill="#ff7a2e" opacity="0.10"/>
+  <rect width="800" height="1000" fill="#000000" opacity="0.06"/>
+</svg>

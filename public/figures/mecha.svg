@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Azure mecha figure studio shot">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0%" stop-color="#181c20"/>
+      <stop offset="55%" stop-color="#0f1113"/>
+      <stop offset="100%" stop-color="#060708"/>
+    </radialGradient>
+    <radialGradient id="spot" cx="50%" cy="32%" r="50%">
+      <stop offset="0%" stop-color="#3aa0ff" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#3aa0ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="armor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef2f6"/>
+      <stop offset="100%" stop-color="#aeb8c2"/>
+    </linearGradient>
+    <linearGradient id="armorblue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3c86d6"/>
+      <stop offset="100%" stop-color="#1d4a86"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#spot)"/>
+
+  <ellipse cx="400" cy="892" rx="240" ry="44" fill="#000000" opacity="0.55"/>
+  <ellipse cx="400" cy="884" rx="210" ry="34" fill="#1b2026"/>
+  <ellipse cx="400" cy="880" rx="210" ry="30" fill="#232a31"/>
+
+  <g>
+    <!-- legs -->
+    <path d="M348 620 L 388 620 L 384 850 L 332 850 Z" fill="url(#armor)"/>
+    <path d="M412 620 L 452 620 L 468 850 L 416 850 Z" fill="url(#armor)"/>
+    <rect x="330" y="800" width="62" height="40" rx="6" fill="url(#armorblue)"/>
+    <rect x="414" y="800" width="62" height="40" rx="6" fill="url(#armorblue)"/>
+
+    <!-- torso -->
+    <path d="M330 430 L 470 430 L 486 600 L 314 600 Z" fill="url(#armor)"/>
+    <path d="M360 446 L 440 446 L 450 560 L 350 560 Z" fill="url(#armorblue)"/>
+    <!-- reactor core -->
+    <circle cx="400" cy="510" r="26" fill="#0b2540"/>
+    <circle cx="400" cy="510" r="16" fill="#5ec2ff"/>
+    <circle cx="400" cy="510" r="7" fill="#eaf7ff"/>
+
+    <!-- shoulders -->
+    <path d="M286 430 L 350 430 L 344 500 L 278 492 Z" fill="url(#armorblue)"/>
+    <path d="M450 430 L 514 430 L 522 492 L 456 500 Z" fill="url(#armorblue)"/>
+    <!-- arms -->
+    <rect x="282" y="492" width="44" height="150" rx="10" fill="url(#armor)"/>
+    <rect x="474" y="492" width="44" height="150" rx="10" fill="url(#armor)"/>
+
+    <!-- head -->
+    <path d="M364 360 L 436 360 L 444 422 L 356 422 Z" fill="url(#armor)"/>
+    <path d="M372 386 L 428 386 L 430 408 L 370 408 Z" fill="#0b2540"/>
+    <rect x="378" y="392" width="44" height="8" rx="4" fill="#5ec2ff"/>
+    <path d="M392 322 L 408 322 L 414 360 L 386 360 Z" fill="#e0392b"/>
+  </g>
+
+  <ellipse cx="400" cy="912" rx="150" ry="14" fill="#3aa0ff" opacity="0.10"/>
+  <rect width="800" height="1000" fill="#000000" opacity="0.06"/>
+</svg>

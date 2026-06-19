@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="Neon pop idol figure studio shot">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="34%" r="80%">
+      <stop offset="0%" stop-color="#221a1f"/>
+      <stop offset="55%" stop-color="#130f12"/>
+      <stop offset="100%" stop-color="#080608"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="34%" r="46%">
+      <stop offset="0%" stop-color="#ff4d8d" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ff4d8d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dress" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff5a47"/>
+      <stop offset="100%" stop-color="#a01f43"/>
+    </linearGradient>
+    <linearGradient id="hair2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd36b"/>
+      <stop offset="100%" stop-color="#d98a2b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+
+  <!-- stage light beams -->
+  <path d="M400 120 L 120 540 L 60 500 Z" fill="#ff4d8d" opacity="0.07"/>
+  <path d="M400 120 L 680 540 L 740 500 Z" fill="#3aa0ff" opacity="0.07"/>
+
+  <ellipse cx="400" cy="892" rx="240" ry="44" fill="#000000" opacity="0.55"/>
+  <ellipse cx="400" cy="884" rx="210" ry="34" fill="#231a20"/>
+  <ellipse cx="400" cy="880" rx="210" ry="30" fill="#2c2028"/>
+
+  <!-- mic stand -->
+  <g>
+    <rect x="300" y="360" width="9" height="180" rx="4" fill="#cfcfd6" transform="rotate(-18 304 450)"/>
+    <circle cx="268" cy="372" r="22" fill="#0c0b0d"/>
+    <circle cx="268" cy="372" r="14" fill="#3a3a40"/>
+  </g>
+
+  <g>
+    <!-- flared dress -->
+    <path d="M400 360
+             C 452 360 472 420 478 500
+             L 556 858 L 244 858 L 322 500
+             C 328 420 348 360 400 360 Z" fill="url(#dress)"/>
+    <!-- ruffle lines -->
+    <path d="M300 700 L 500 700 L 506 730 L 294 730 Z" fill="#ffffff" opacity="0.18"/>
+    <path d="M280 780 L 520 780 L 526 808 L 274 808 Z" fill="#ffffff" opacity="0.14"/>
+    <!-- star on chest -->
+    <path d="M400 440 l 9 22 24 2 -19 16 7 23 -21 -14 -21 14 7 -23 -19 -16 24 -2 z" fill="#ffe27a"/>
+
+    <!-- head -->
+    <circle cx="400" cy="300" r="54" fill="#f0e0d6"/>
+    <!-- twin-tail hair -->
+    <path d="M346 300 C 332 222 382 196 400 196 C 418 196 468 222 454 300
+             C 462 330 458 360 452 388 L 470 470 L 440 470 L 436 350
+             L 364 350 L 360 470 L 330 470 L 348 388 C 342 360 338 330 346 300 Z" fill="url(#hair2)"/>
+    <circle cx="356" cy="244" r="12" fill="#ff4d8d"/>
+    <circle cx="444" cy="244" r="12" fill="#ff4d8d"/>
+    <!-- arm to mic -->
+    <path d="M348 470 C 312 440 300 400 304 372 L 332 384 C 330 410 340 440 372 460 Z" fill="#8c1c3a"/>
+  </g>
+
+  <ellipse cx="400" cy="912" rx="150" ry="14" fill="#ff4d8d" opacity="0.12"/>
+  <rect width="800" height="1000" fill="#000000" opacity="0.05"/>
+</svg>
